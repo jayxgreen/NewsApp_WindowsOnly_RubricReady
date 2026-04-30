@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NewsApp.Pages.NewsDetailPage"
+             Title="News Details">
+    <ScrollView>
+        <VerticalStackLayout Padding="18" Spacing="16">
+            <Image x:Name="ArticleImage" HeightRequest="260" Aspect="AspectFill" HorizontalOptions="Fill" />
+            <Label x:Name="TitleLabel" FontSize="24" FontAttributes="Bold" LineBreakMode="WordWrap" />
+            <Label x:Name="SourceLabel" FontSize="13" TextColor="#6B7280" />
+            <Label x:Name="ContentLabel" FontSize="16" LineBreakMode="WordWrap" />
+            <Button Text="Back to Articles" Clicked="BackButton_Clicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
